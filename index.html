@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Діалекти України</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Діалекти України</h1>
+    <p>Вебдодаток для вивчення українських діалектів</p>
+</header>
+
+<section id="about">
+
+    <h2>Про проєкт</h2>
+
+    <p>
+        Вебдодаток створений для дослідження українських діалектів.
+        Словникова база сформована на основі відкритих діалектологічних ресурсів
+        та містить понад 51 тисячу записів.
+    </p>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat-card">
+        <h3>51 543</h3>
+        <p>Записи</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>43 165</h3>
+        <p>Унікальні слова</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>2 350</h3>
+        <p>Населені пункти</p>
+    </div>
+
+</section>
+
+<nav>
+    <a href="#about">Про проєкт</a>
+    <a href="#map">Карта</a>
+    <a href="#randomWord">Діалектизм дня</a>
+    <a href="#dictionary">Словник</a>
+</nav>
+
+<section id="map">
+
+    <h2>Карта діалектних груп</h2>
+
+    <div class="regions">
+
+        <div
+            class="region-card"
+            onclick="showCity(114)"
+        >
+            <h3>Західнокарпатська група</h3>
+            <p>≈ 10 803 слова</p>
+        </div>
+
+        <div
+            class="region-card"
+            onclick="showCity(2336)"
+        >
+            <h3>Галицька група</h3>
+            <p>≈ 2 246 слів</p>
+        </div>
+
+        <div
+            class="region-card"
+            onclick="showCity(265)"
+        >
+            <h3>Подільська група</h3>
+            <p>≈ 2 174 слова</p>
+        </div>
+
+        <div
+            class="region-card"
+            onclick="showCity(7898)"
+        >
+            <h3>Поліська група</h3>
+            <p>≈ 1 691 слово</p>
+        </div>
+
+        <div
+            class="region-card"
+            onclick="showCity(2347)"
+        >
+            <h3>Буковинська група</h3>
+            <p>≈ 1 628 слів</p>
+        </div>
+
+    </div>
+
+    <p style="margin-top:20px;">
+        * Групування є попереднім і базується на територіальній класифікації
+        словникових записів за city_id. У майбутньому планується автоматичне
+        визначення області та діалектного ареалу для кожного слова.
+    </p>
+
+</section>
+
+<section id="randomWord">
+
+    <h2>Рандомний діалектизм</h2>
+
+    <p>
+        Натисніть кнопку, щоб отримати випадковий діалектизм із бази даних.
+    </p>
+
+    <button onclick="showRandomWord()">
+        Показати випадкове слово
+    </button>
+
+    <div id="randomWordContainer"></div>
+
+</section>
+
+<section id="dictionary">
+
+    <h2>Словник діалектизмів</h2>
+
+    <button onclick="showAllWords()">
+        Показати весь словник
+    </button>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Пошук слова, значення або опису..."
+        onkeyup="searchWords()"
+    >
+
+    <p id="resultsCount"></p>
+
+    <div id="dictionaryContainer"></div>
+
+</section>
+
+<footer>
+    <p>
+        © 2026 Вебдодаток для дослідження українських діалектів
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

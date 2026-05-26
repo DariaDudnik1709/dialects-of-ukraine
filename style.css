@@ -1,0 +1,308 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#eef1f5;
+    color:#2d3748;
+    line-height:1.7;
+}
+
+/* ===== ШАПКА ===== */
+
+header{
+    background:linear-gradient(
+        135deg,
+        #44546A,
+        #5B6B82
+    );
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+header h1{
+    font-size:72px;
+    font-weight:700;
+    margin-bottom:20px;
+    letter-spacing:1px;
+}
+
+header p{
+    font-size:28px;
+    opacity:0.95;
+}
+
+/* ===== МЕНЮ ===== */
+
+nav{
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:18px;
+    box-shadow:0 2px 12px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    text-decoration:none;
+    color:#44546A;
+    font-weight:600;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#7A879A;
+}
+
+/* ===== ЗАГАЛЬНІ СЕКЦІЇ ===== */
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    color:#44546A;
+    margin-bottom:30px;
+    font-size:42px;
+}
+
+/* ===== ПРО ПРОЄКТ ===== */
+
+#about{
+    background:white;
+    border-radius:24px;
+    padding:40px;
+    box-shadow:0 4px 18px rgba(0,0,0,0.08);
+    margin-top:30px;
+}
+
+#about p{
+    font-size:22px;
+}
+
+/* ===== СТАТИСТИКА ===== */
+
+.stats{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.stat-card{
+    background:white;
+    min-width:220px;
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 4px 18px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-6px);
+}
+
+.stat-card h3{
+    font-size:52px;
+    color:#44546A;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    font-size:20px;
+}
+
+/* ===== КАРТА ДІАЛЕКТІВ ===== */
+
+#map{
+    background:#f7f8fb;
+    border-radius:24px;
+}
+
+.regions{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.region-card{
+    width:320px;
+
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 4px 18px rgba(0,0,0,0.08);
+    border-left:6px solid #44546A;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.region-card:hover{
+    transform:translateY(-6px);
+}
+
+.region-card h3{
+    color:#44546A;
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+.region-card p{
+    font-size:18px;
+}
+
+/* ===== ДІАЛЕКТИЗМ ДНЯ ===== */
+
+#randomWord{
+    background:white;
+    border-radius:24px;
+    padding:35px;
+    box-shadow:0 4px 18px rgba(0,0,0,0.08);
+    text-align:center;
+}
+
+#randomWord p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+#randomWordContainer{
+    margin-top:25px;
+}
+
+/* ===== СЛОВНИК ===== */
+
+#dictionary{
+    max-width:1000px;
+}
+
+#searchInput{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    font-size:18px;
+    margin-bottom:20px;
+    box-shadow:0 2px 12px rgba(0,0,0,0.1);
+}
+
+#resultsCount{
+    margin-bottom:20px;
+    font-weight:600;
+    font-size:18px;
+    color:#44546A;
+}
+
+#dictionary button{
+    margin-bottom:20px;
+}
+
+/* ===== КАРТКИ СЛІВ ===== */
+
+.word-card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:20px;
+    box-shadow:0 4px 18px rgba(0,0,0,0.08);
+    border-left:6px solid #44546A;
+    transition:0.3s;
+    text-align:left;
+}
+
+.word-card:hover{
+    transform:translateY(-4px);
+}
+
+.word-card h3{
+    color:#44546A;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.word-card p{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+/* ===== КНОПКИ ===== */
+
+button{
+    padding:14px 24px;
+    border:none;
+    border-radius:14px;
+    background:#44546A;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#354255;
+}
+
+/* ===== ПІДВАЛ ===== */
+
+footer{
+    background:#44546A;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:50px;
+    font-size:18px;
+}
+
+/* ===== МОБІЛЬНА ВЕРСІЯ ===== */
+
+@media(max-width:768px){
+
+    header{
+        padding:70px 20px;
+    }
+
+    header h1{
+        font-size:42px;
+    }
+
+    header p{
+        font-size:18px;
+    }
+
+    h2{
+        font-size:30px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .stats{
+        flex-direction:column;
+    }
+
+    .stat-card{
+        width:100%;
+    }
+
+    .region-card{
+        width:100%;
+    }
+
+    .word-card h3{
+        font-size:24px;
+    }
+}
